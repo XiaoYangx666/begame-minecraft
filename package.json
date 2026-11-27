@@ -1,0 +1,50 @@
+{
+    "name": "@begame/minecraft",
+    "version": "0.1.1",
+    "private": true,
+    "type": "module",
+    "files": [
+        "dist"
+    ],
+    "exports": {
+        ".": {
+            "types": "./dist/platform/runtime.d.ts",
+            "import": "./dist/platform/runtime.js"
+        },
+        "./scope": {
+            "types": "./dist/runtime.d.ts",
+            "import": "./dist/runtime.js"
+        },
+        "./presentation-resources": {
+            "types": "./dist/presentation-resources.d.ts",
+            "import": "./dist/presentation-resources.js"
+        },
+        "./assembly": {
+            "types": "./dist/platform/assembly.d.ts",
+            "import": "./dist/platform/assembly.js"
+        },
+        "./visual": {
+            "types": "./dist/platform/visual.d.ts",
+            "import": "./dist/platform/visual.js"
+        },
+        "./presentation": {
+            "types": "./dist/platform/presentation.d.ts",
+            "import": "./dist/platform/presentation.js"
+        },
+        "./text": {
+            "types": "./dist/platform/text.d.ts",
+            "import": "./dist/platform/text.js"
+        }
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.json",
+        "prepack": "npm run build"
+    },
+    "peerDependencies": {
+        "@minecraft/server": ">=2.10.0"
+    },
+    "devDependencies": {
+        "@minecraft/server": "2.11.0",
+        "typescript": "^5.9.3"
+    }
+}
