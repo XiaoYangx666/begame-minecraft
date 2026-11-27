@@ -1,7 +1,6 @@
 {
     "name": "@begame/minecraft",
     "version": "0.1.1",
-    "private": true,
     "type": "module",
     "files": [
         "dist"
@@ -46,5 +45,15 @@
     "devDependencies": {
         "@minecraft/server": "2.11.0",
         "typescript": "^5.9.3"
+    },
+    "license": "MIT",
+    "description": "Minecraft Bedrock adapter for scheduling, world resources, entity text, input, and seats",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/XiaoYangx666/begame-minecraft.git"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org"
     }
 }
